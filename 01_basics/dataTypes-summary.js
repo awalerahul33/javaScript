@@ -27,3 +27,8 @@ let myObj ={
 const myFunction = function(){
     console.log("Hello World");
 }
+
+
+// **************** memories *****************
+//Stack = Primitives --get copy of variable
+//Heap = Reference (Non Primitive) -- get ref of original value
