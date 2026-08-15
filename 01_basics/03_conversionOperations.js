@@ -46,6 +46,11 @@ let stringNumber =String(someNumber)
 // console.log(-true); output should be 0
 // console.log(true-); output should be invalid
 
+let gameCounter =100;
+gameCounter++;
+console.log(gameCounter); //Prefix and Postfix
+
+
 
 
 
