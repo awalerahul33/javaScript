@@ -16,8 +16,41 @@ let booleanIsLoggedIn =Boolean(isLoggedIn);
 let someNumber=33;
 
 let stringNumber =String(someNumber)
-console.log(typeof stringNumber);
-console.log(stringNumber);
+// console.log(typeof stringNumber);
+// console.log(stringNumber);
+
+// ***************** Operations *****************
+
+// let str1= "Hello";
+// let str2= " Rahul";
+// let str3 = str1 + str2
+// console.log(str3); simple example
+
+// console.log(2 +2);   //simple math operations
+// console.log(2 -2);   
+// console.log(2 *2);
+// console.log(2 /2);
+// console.log(2 **3);  //2 to the power 3
+// console.log(2 %2);   //modulo
+
+// console.log("1"+2); output should be 12 
+// console.log(1+"2"); output should be 12 as well
+// console.log("1"+"2"); output should be 12 as well
+// console.log(1+2+"2"); output should be 32 -- if first value is num then first do calculatiom then remaining consider as string
+// console.log("1"+"2"); output should be 12
+// console.log("1"+2+3); output should be 123 -- but if first number is string remaining all consider as string
+
+// console.log(true); output should be true
+// console.log(+true); output should be 1
+// console.log(true+); output should be invalid
+// console.log(-true); output should be 0
+// console.log(true-); output should be invalid
+
+
+
+
+
+
 
 
 
