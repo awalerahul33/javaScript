@@ -54,4 +54,4 @@ const combinedObject = Object.assign({}, obj1, obj2, nestedObject);
 
 //*************************object destructuring*******************/
 const { name :n1, details } = nestedObject; //destructuring assignment
-console.log(n1, details);
+//console.log(n1, details);
