@@ -48,5 +48,10 @@ const combinedObject = Object.assign({}, obj1, obj2, nestedObject);
 // console.log(Object.entries(nestedObject)); // [['a', 1], ['b', 2], ['c', 3], ['d', 4], ['name', 'Nested'], ['details', { age: 30, address: { street: '123 Main St', city: 'New York', state: 'NY' } }]]
 
 //********************Object hasOwnProperty*******************/
-console.log(nestedObject.hasOwnProperty('name')); // true
-console.log(nestedObject.hasOwnProperty('age')); // false
+// console.log(nestedObject.hasOwnProperty('name')); // true
+// console.log(nestedObject.hasOwnProperty('age')); // false
+
+
+//*************************object destructuring*******************/
+const { name :n1, details } = nestedObject; //destructuring assignment
+console.log(n1, details);
